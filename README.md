@@ -1,3 +1,25 @@
+# GBS-Control STV9426 Hardware OSD & IR Remote Mod
+
+**Official open-source release by the original developer of the GBS-Control OSD mod.**
+
+This firmware extends the legendary  [ramapcsx2/gbs-control](https://github.com/ramapcsx2/gbs-control) scaler with a full-featured, hardware-rendered On-Screen Display (OSD) powered by an external **STV9426** OSD generator chip (via I2C) and full **IR remote control** support (NEC).
+
+Unlike simplified clones, this version unlocks direct, real-time access to deep low-level video processor registers of the **Tvia Trueview5725** directly from your TV/monitor screen—no smartphone or Wi-Fi connection required.
+
+![GBS-Control STV9426 OSD Menu Overview](images/osd_menu_overview.png)
+
+## Key Features
+
+* **Real-Time Signal Info Overlay:** Displays exact output resolution, refresh rate (`Hz`), input signal standard (`SDTV/EDTV/HDTV`, `RGB/YPbPr`, `interlace/progressive`), and line/pixel counts (`V` / `H`).
+* **On-Screen Profile Manager:** Load, save, and **rename custom preset slots directly via the OSD** using the remote control.
+* **Deep Video & ADC Calibration:**
+* **ADC Gain & Offset:** Independent per-channel calibration (`R/Pr`, `G/Y`, `B/Pb`).
+* **Sharpness & Peaking Engine:** Multi-band contour & detail enhancement (`LB`, `LH`, `HB`, `HH` gains), noise thresholds, and filter tap selection (`tap5`).
+* **Step Response Control:** Fine-tuning of `Step gain`, `Step clip`, and `Step delay`.
+* **Advanced Color Processing:** `Contrast`, `Saturation`, `Hue/Sat` (independent `R/V` & `B/U` gain), `Black/White level`, `Non-linear saturation`, `Color focus U/V`, `Skin tone`, and `Blue stretch`.
+* **Scanlines & Line Filter:** Quick toggle and intensity adjustment right from the screen.
+* **Full Web UI Compatibility:** Retains 100% compatibility with the original ESP8266 Wi-Fi web interface.
+---
 # gbs-control
 
 Documentation: https://ramapcsx2.github.io/gbs-control/
