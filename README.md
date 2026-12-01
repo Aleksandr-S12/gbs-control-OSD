@@ -1,5 +1,9 @@
 # GBS-Control STV9426 Hardware OSD & IR Remote Mod
 
+**Created by Aleksandr Karabanov** — [YouTube Channel (Karabanov Aleksandr)](https://www.youtube.com/channel/UCkNk5gQMIu8k9xW-uENsBzw)
+
+*Official open-source release by the original developer of the GBS-Control STV9426 Hardware OSD mod.*
+
 **Official open-source release by the original developer of the GBS-Control OSD mod.**
 
 This firmware extends the legendary  [ramapcsx2/gbs-control](https://github.com/ramapcsx2/gbs-control) scaler with a full-featured, hardware-rendered On-Screen Display (OSD) powered by an external **STV9426** OSD generator chip (via I2C) and full **IR remote control** support (NEC).
