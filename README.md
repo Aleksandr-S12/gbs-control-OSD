@@ -58,7 +58,8 @@ To compile the firmware from source in **Arduino IDE**:
 2. Open **Tools → Manage Libraries...** and install:
    * **`IRremoteESP8266`** by David Conran (tested with **v2.8.4**)
    * **`ESP8266 and ESP32 OLED driver for SSD1306 displays`** (standard dependency from the original `gbs-control` project)
-3. If you downloaded the repository as a ZIP archive, rename the extracted folder from `gbs-control-OSD-master` to **`gbs-control-OSD`**, open **`gbs-control-OSD.ino`**, select your board (`4MB (FS:1MB OTA:~1019KB)` flash layout), and compile/upload.
+3. If you downloaded the repository as a ZIP archive, rename the extracted folder from `gbs-control-OSD-master` to **`gbs-control-OSD`**.
+4. Open **`gbs-control-OSD.ino`**, select your board (`4MB (FS:1MB OTA:~1019KB)` flash layout), and compile/upload.
 
 ---
 # gbs-control
