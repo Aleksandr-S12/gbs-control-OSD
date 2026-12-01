@@ -19,6 +19,12 @@ Unlike simplified clones, this version unlocks direct, real-time access to deep 
 * **Advanced Color Processing:** `Contrast`, `Saturation`, `Hue/Sat` (independent `R/V` & `B/U` gain), `Black/White level`, `Non-linear saturation`, `Color focus U/V`, `Skin tone`, and `Blue stretch`.
 * **Scanlines & Line Filter:** Quick toggle and intensity adjustment right from the screen.
 * **Full Web UI Compatibility:** Retains 100% compatibility with the original ESP8266 Wi-Fi web interface.
+  
+## Hardware & Audio Mod Schematics
+
+In addition to the **STV9426** I2C OSD generator and IR receiver, this firmware supports hardware volume control via the **PT2257** I2C stereo volume controller IC with discrete output buffer stages (`BCW60` / `BC846B`):
+
+![PT2257 Audio Volume Control Schematic](images/audio_pt2257_schematic.png)
 ---
 # gbs-control
 
