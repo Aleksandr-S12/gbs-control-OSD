@@ -5,8 +5,7 @@
    modified for inclusion in gbs-control
    see /3rdparty/PersWiFiManager/ for original code and license
 */
-#include "config.h"
-#if defined(ESP8266) && ENABLE_WIFI
+#if defined(ESP8266)
 #ifndef PERSWIFIMANAGER_H
 #define PERSWIFIMANAGER_H
 

@@ -1431,13 +1431,33 @@ section[name="alert"] {
             </div>
             <div class="gbs-flex">
               <button
-                gbs-message="N"
+                gbs-message="P"
                 gbs-message-type="user"
                 gbs-click="repeat"
                 class="gbs-button gbs-button__control"
               >
                 <div class="gbs-icon">add_circle_outline</div>
                 <div>Contrast</div>
+              </button>
+              <button
+                gbs-message="S"
+                gbs-message-type="user"
+                gbs-click="repeat"
+                class="gbs-button gbs-button__control"
+              >
+                <div class="gbs-icon">remove_circle_outline</div>
+                <div>Contrast</div>
+              </button>
+            </div>
+            <div class="gbs-flex">
+              <button
+                gbs-message="N"
+                gbs-message-type="user"
+                gbs-click="repeat"
+                class="gbs-button gbs-button__control"
+              >
+                <div class="gbs-icon">add_circle_outline</div>
+                <div>Pb/U gain</div>
               </button>
               <button
                 gbs-message="M"
@@ -1446,7 +1466,7 @@ section[name="alert"] {
                 class="gbs-button gbs-button__control"
               >
                 <div class="gbs-icon">remove_circle_outline</div>
-                <div>Contrast</div>
+                <div>Pb/U gain</div>
               </button>
             </div>
             <div class="gbs-flex">
@@ -1455,32 +1475,12 @@ section[name="alert"] {
                 gbs-message-type="user"
                 gbs-click="repeat"
                 class="gbs-button gbs-button__control"
-              >
-                <div class="gbs-icon">add_circle_outline</div>
-                <div>Pb/U gain</div>
-              </button>
-              <button
-                gbs-message="H"
-                gbs-message-type="user"
-                gbs-click="repeat"
-                class="gbs-button gbs-button__control"
-              >
-                <div class="gbs-icon">remove_circle_outline</div>
-                <div>Pb/U gain</div>
-              </button>
-            </div>
-            <div class="gbs-flex">
-              <button
-                gbs-message="P"
-                gbs-message-type="user"
-                gbs-click="repeat"
-                class="gbs-button gbs-button__control"
                 >
                 <div class="gbs-icon">add_circle_outline</div>
                 <div>Pr/V gain</div>
               </button>
               <button
-                gbs-message="S"
+                gbs-message="H"
                 gbs-message-type="user"
                 gbs-click="repeat"
                 class="gbs-button gbs-button__control"
@@ -1752,6 +1752,22 @@ section[name="alert"] {
                 </td>
                 <td class="gbs-icon">toggle_off</td>
               </tr>
+			    <td>
+                  IR Remote Control: Key Codes
+                  <!-- prettier-ignore -->
+                  <ul class="gbs-help">
+                    <li>Reading the code of the IR remote control buttons.</li>
+                  </ul>
+                </td>
+			    <td
+				 class="gbs-icon"
+                 gbs-message="I"
+                 gbs-message-type="user"
+                 gbs-click="normal"                
+				 style="cursor: pointer"
+                >
+                 swap_horiz
+                </td>
             </table>
           </fieldset>
         </section>

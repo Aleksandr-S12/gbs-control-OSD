@@ -434,9 +434,9 @@ public:
 #endif
 #ifdef FS_DEBUG_LED
         if (correction == 0) {
-            digitalWrite(LED_BUILTIN, LOW); // LED ON
+            digitalWrite(15, LOW); // LED ON
         } else {
-            digitalWrite(LED_BUILTIN, HIGH); // LED OFF
+            digitalWrite(15, HIGH); // LED OFF
         }
 #endif
 
