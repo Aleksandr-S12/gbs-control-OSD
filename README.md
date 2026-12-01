@@ -19,12 +19,36 @@ Unlike simplified clones, this version unlocks direct, real-time access to deep 
 * **Advanced Color Processing:** `Contrast`, `Saturation`, `Hue/Sat` (independent `R/V` & `B/U` gain), `Black/White level`, `Non-linear saturation`, `Color focus U/V`, `Skin tone`, and `Blue stretch`.
 * **Scanlines & Line Filter:** Quick toggle and intensity adjustment right from the screen.
 * **Full Web UI Compatibility:** Retains 100% compatibility with the original ESP8266 Wi-Fi web interface.
-  
-## Hardware & Audio Mod Schematics
+* **Built-in IR Remote Key Learning (Web UI):** Easily map and customize button codes for any compatible IR remote directly from the `gbscontrol.local` web interface (`IR Remote Control: Key Codes`):
 
-In addition to the **STV9426** I2C OSD generator and IR receiver, this firmware supports hardware volume control via the **PT2257** I2C stereo volume controller IC with discrete output buffer stages (`BCW60` / `BC846B`):
+![IR Remote Key Learning in Web UI](images/ir_key_codes_webui.png)
+
+  
+## Hardware & Wiring Schematics
+
+### Pinout Summary (Wemos D1 Mini / ESP8266)
+
+| Peripheral / IC | Signal | Wemos D1 Mini Pin | Notes |
+| :--- | :--- | :--- | :--- |
+| **STV9426** (OSD IC) | `SCL` (Pin 9) | **`D1`** (GPIO5) | Via `470 Ω` resistor (`R3`), `5V` power (`Vdd` Pin 4, min `4.80V`) |
+| **STV9426** (OSD IC) | `SDA` (Pin 10) | **`D2`** (GPIO4) | Via `470 Ω` resistor (`R2`) |
+| **IR Receiver** (VS1838B) | `DATA (S)` | **`D4`** (GPIO2) | `3.3V` power (`+`), `GND` (`-`), NEC protocol |
+| **PT2257** (Volume IC) | `SCL` / `SDA` | **`D1`** / **`D2`** | Shared I2C bus, `5V` power |
+
+### 1. STV9426 OSD Generator Wiring (DIP16)
+
+![STV9426 Hardware OSD Wiring Diagram](images/osd_stv9426_wiring.png)
+
+### 2. IR Receiver Wiring (VS1838B)
+
+![IR Receiver Wiring Diagram](images/ir_receiver_wiring.png)
+
+### 3. Hardware Audio Volume Control (PT2257)
+
+Optional I2C stereo volume controller stage with discrete emitter-follower buffers (`BCW60` / `BC846B`):
 
 ![PT2257 Audio Volume Control Schematic](images/audio_pt2257_schematic.png)
+
 ---
 # gbs-control
 
