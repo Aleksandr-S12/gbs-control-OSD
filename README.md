@@ -51,6 +51,15 @@ Optional I2C stereo volume controller stage with discrete emitter-follower buffe
 
 ![PT2257 Audio Volume Control Schematic](images/audio_pt2257_schematic.png)
 
+## Compilation & Required Libraries (Arduino IDE)
+
+To compile the firmware from source in **Arduino IDE**:
+1. Install the **ESP8266 Board Package** (e.g., Wemos D1 R1 / D1 mini or NodeMCU 1.0 ESP-12E).
+2. Open **Tools → Manage Libraries...** and install:
+   * **`IRremoteESP8266`** by David Conran (tested with **v2.8.4**)
+   * **`ESP8266 and ESP32 OLED driver for SSD1306 displays`** (standard dependency from the original `gbs-control` project)
+3. Open `gbs-control.ino`, select your board (`4MB (FS:1MB OTA:~1019KB)` flash layout), and compile/upload.
+
 ---
 # gbs-control
 
