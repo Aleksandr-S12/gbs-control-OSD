@@ -1,5 +1,11 @@
 # GBS-Control STV9426 Hardware OSD & IR Remote Mod
 
+> **⚠️ Warning / Предупреждение:**
+> 
+> **EN:** This firmware is designed for classic **GBS-8200 / GBS-8220** boards with the **STV9426** OSD mod. If you flash it onto commercial hybrid clones (such as **RetroScaler GBSC Pro**), **Composite and S-Video inputs may stop working** if their switching is controlled by the factory-modified firmware rather than hardware auto-detection. Always back up your stock firmware before flashing.
+> 
+> **RU:** Прошивка предназначена для классических плат **GBS-8200 / GBS-8220** с модом **STV9426**. При установке на коммерческие гибридные клоны (например, **RetroScaler GBSC Pro**) **входы Composite и S-Video могут перестать работать**, если их переключение завязано на заводскую модифицированную прошивку, а не на аппаратный автовыбор. Обязательно сделайте бэкап стоковой прошивки перед обновлением.
+
 **Created by Aleksandr Karabanov** — [YouTube Channel (Karabanov Aleksandr)](https://www.youtube.com/channel/UCkNk5gQMIu8k9xW-uENsBzw)
 
 **Official open-source release by the original developer of the GBS-Control OSD mod.**
