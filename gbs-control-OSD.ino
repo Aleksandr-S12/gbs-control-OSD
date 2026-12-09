@@ -240,10 +240,8 @@ class SerialMirror : public Stream
 {
     size_t write(const uint8_t *data, size_t size)
     {
-      if (ESP.getFreeHeap() > 20000) {
+      if (ESP.getFreeHeap() > 9000) {
         webSocket.broadcastTXT(data, size);
-      } else {
-        webSocket.disconnect();
       }
       Serial.write(data, size);
       return size;
@@ -251,10 +249,8 @@ class SerialMirror : public Stream
 
     size_t write(const char *data, size_t size)
     {
-      if (ESP.getFreeHeap() > 20000) {
+      if (ESP.getFreeHeap() > 9000) {
         webSocket.broadcastTXT(data, size);
-      } else {
-        webSocket.disconnect();
       }
       Serial.write(data, size);
       return size;
@@ -262,10 +258,8 @@ class SerialMirror : public Stream
 
     size_t write(uint8_t data)
     {
-      if (ESP.getFreeHeap() > 20000) {
+      if (ESP.getFreeHeap() > 9000) {
         webSocket.broadcastTXT(&data, 1);
-      } else {
-        webSocket.disconnect();
       }
       Serial.write(data);
       return 1;
@@ -273,10 +267,8 @@ class SerialMirror : public Stream
 
     size_t write(char data)
     {
-      if (ESP.getFreeHeap() > 20000) {
+      if (ESP.getFreeHeap() > 9000) {
         webSocket.broadcastTXT(&data, 1);
-      } else {
-        webSocket.disconnect();
       }
       Serial.write(data);
       return 1;
@@ -7790,8 +7782,10 @@ void handleWiFi(boolean instant)
 }
 
 void myLog(char const* type, char command) {
-  SerialM.printf("%s command %c at settings source %d, custom slot %d, status %x\n",
-                 type, command, uopt->presetPreference, uopt->presetSlot, rto->presetID);
+  //SerialM.printf("%s command %c at settings source %d, custom slot %d, status %x\n",
+  //type, command, uopt->presetPreference, uopt->presetSlot, rto->presetID);
+  (void)type;
+  (void)command;
 }
 
 void loop()
@@ -16244,7 +16238,7 @@ void OSD_selectOption() {
       set_ = -1;
     }
 
-    colour1 = main0; OSD_String (0, _15, String((set_), DEC) + " ");//счетчик
+    colour1 = main0; OSD_String (0, _14, String((set_), DEC) + " ");//счетчик
 
     if (irrecv.decode(&results)) {
       OSD_IR_new();//Команды пульта из памяти

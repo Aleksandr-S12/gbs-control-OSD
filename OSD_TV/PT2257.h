@@ -28,11 +28,15 @@ void PT_MUTE (char A_data) {
 } 
 
 void PT_2257 (char A_data) {
+  static int last_vol = -1;
+  if (A_data == last_vol) return; // Если громкость не менялась — не грузим I2C
+  last_vol = A_data;
+
   Wire.beginTransmission(pt2257);
   Wire.write(A_data / 10 + 224); // -10 dB
   Wire.write(A_data % 10 + 208); // -1 dB
   Wire.endTransmission();
-}  
+} 
 
 /*
 void PT_Left (char A_data) {
