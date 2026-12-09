@@ -16734,7 +16734,7 @@ void OSD_selectOption() {
 
     //Ver.
     colour1 = 0x10;
-    OSD_print (3, _22, "v4.3e");
+    OSD_print (3, _22, "v4.3f");
 
     if (irrecv.decode(&results)) {
       OSD_IR_new();//Команды пульта из памяти
